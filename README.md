@@ -248,6 +248,7 @@ All 52 Impacket example scripts, ported and tested against live Active Directory
 | `jspacket-secretsdump` | Domain/local credential dump (DRSUAPI, SAM, LSA, cached) |
 | `jspacket-dpapi` | DPAPI backup key retrieval, masterkey/credential/vault decrypt |
 | `jspacket-samedit` | In-place SAM hive password editing |
+| `jspacket-Get-GPPPassword` | Decrypt Group Policy Preferences passwords from SYSVOL |
 
 ### Kerberos
 | Tool | Description |
