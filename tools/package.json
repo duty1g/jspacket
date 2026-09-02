@@ -15,6 +15,7 @@
   ],
   "bin": {
     "jspacket-secretsdump": "./dist/secretsdump.mjs",
+    "jspacket-getGPPPassword": "./dist/getGPPPassword.mjs",
     "jspacket-lookupsid": "./dist/lookupsid.mjs",
     "jspacket-samrdump": "./dist/samrdump.mjs",
     "jspacket-rpcdump": "./dist/rpcdump.mjs",
